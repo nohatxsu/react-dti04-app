@@ -8,7 +8,7 @@ function SquareCal() {
   return (
     <>
       <NavBar />
-      <HeaderCal titleName="Square Calculator" imgName={square}/>
+      <HeaderCal titleName="Square Calculator" titleColor="Blue" imgName={square}/>
       <Footer emoji="🟦"/>
     </>
   )

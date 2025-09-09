@@ -8,7 +8,7 @@ function CarCal() {
   return (
     <>
       <NavBar />
-      <HeaderCal titleName="Car Calculator" imgName={car}/>
+      <HeaderCal titleName="Car Calculator" titleColor="Red" imgName={car}/>
       <Footer emoji="🚗"/>
     </>
 

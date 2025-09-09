@@ -9,7 +9,7 @@ function BmrCal() {
   return (
     <>
       <NavBar />
-      <HeaderCal titleName="BMR Calculator" imgName={bmr}/>
+      <HeaderCal titleName="BMR Calculator" titleColor="Green" imgName={bmr}/>
       <Footer emoji="💪"/>
     </>
   )
